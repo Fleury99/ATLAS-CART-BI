@@ -1,6 +1,6 @@
 # AtlasCart BI — Pilotage décisionnel d'une boutique e-commerce marocaine
 
-**Projet de BI & Datavisualisation avancée — B3 IA & Data, Ynov Casablanca**  
+**Projet de BI & Datavisualisation avancée**  
 **Outil BI : Metabase Open Source · Base analytique : PostgreSQL · Environnement : Docker Compose**
 
 > AtlasCart est le nom de marque fictif retenu pour le cas pédagogique fourni. Il ne modifie ni le périmètre, ni les données, ni les objectifs du sujet officiel.
@@ -79,7 +79,7 @@ Le projet est piloté par Compose : les commandes et les conteneurs restent iden
 ### Linux
 
 ```bash
-git clone https://github.com/VOTRE-COMPTE/ATLAS-CART-BI.git
+git clone https://github.com/Fleury99/ATLAS-CART-BI.git
 cd ATLAS-CART-BI
 cp .env.example .env
 ```
@@ -95,7 +95,7 @@ docker compose ps
 ### Windows — PowerShell
 
 ```powershell
-git clone https://github.com/VOTRE-COMPTE/ATLAS-CART-BI.git
+git clone https://github.com/Fleury99/ATLAS-CART-BI.git
 Set-Location ATLAS-CART-BI
 Copy-Item .env.example .env
 ```
@@ -107,8 +107,6 @@ docker compose config --quiet
 docker compose up -d
 docker compose ps
 ```
-
-> Le lien `https://github.com/VOTRE-COMPTE/ATLAS-CART-BI.git` est un modèle : remplacez `VOTRE-COMPTE` par le compte GitHub qui héberge réellement le dépôt.
 
 ## 6. Accès aux services
 
@@ -171,7 +169,7 @@ git add .
 git status  # vérifier que .env n'est pas listé
 git commit -m "chore: initialisation du socle AtlasCart BI"
 git branch -M main
-git remote add origin https://github.com/VOTRE-COMPTE/ATLAS-CART-BI.git
+git remote add origin https://github.com/Fleury99/ATLAS-CART-BI.git
 git push -u origin main
 ```
 
