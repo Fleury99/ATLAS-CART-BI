@@ -195,7 +195,8 @@ docker compose exec -T postgres \
 ```
 
 Les définitions, périmètres et précautions de calcul sont détaillés dans `docs/mission_2_methodology.md`.
-Les valeurs de référence calculées à partir des CSV d'origine sont dans `docs/mission_2_reference_results.md`.
+Les valeurs de référence recalculées à partir des CSV d'origine sont dans `docs/mission_2_reference_results.md`.
+Les dix requêtes ont été exécutées dans PostgreSQL et leurs résultats ont été validés ; le journal d'exécution est dans `docs/mission_2_execution_validation.md`.
 
 ## 10. Publier le dépôt sur GitHub
 
