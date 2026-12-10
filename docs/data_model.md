@@ -1,6 +1,6 @@
 # Modèle relationnel — AtlasCart BI
 
-## Schéma logique
+## 1. Schéma logique / physique
 
 ```mermaid
 erDiagram
@@ -59,42 +59,68 @@ erDiagram
     }
 ```
 
-## Clés et cardinalités
+Le diagramme représente les relations déclarées dans PostgreSQL. Les cardinalités observées sur les données sont précisées dans le tableau ci-dessous.
 
-| Relation | Cardinalité observée / contrainte | Interprétation |
+## 2. Clés et cardinalités vérifiées
+
+| Relation | Clé et contrainte | Cardinalité / constat |
 |---|---|---|
-| `clients.client_id` → `commandes.client_id` | 1:N | Un client peut passer plusieurs commandes. Chaque commande fournie a un client identifié. |
-| `clients.client_id` → `sessions.client_id` | 1:N, côté session nullable | Un client peut avoir plusieurs sessions ; une session peut être anonyme. |
-| `commandes.commande_id` → `lignes_commandes.commande_id` | 1:N | Une commande contient une ou plusieurs lignes produit. |
-| `produits.produit_id` → `lignes_commandes.produit_id` | 1:N | Un produit peut apparaître dans plusieurs lignes. |
-| `sessions.commande_id` → `commandes.commande_id` | 0:1 par session, unique côté session | Une session associe au plus une commande ; les données fournies relient les 395 commandes à exactement une session chacune. |
+| `clients.client_id` → `commandes.client_id` | FK `commandes_client_id_fkey` | Un client peut passer plusieurs commandes ; chaque commande fournie a un client identifié. |
+| `clients.client_id` → `sessions.client_id` | FK `sessions_client_id_fkey`, nullable | Un client peut avoir plusieurs sessions ; une session peut être anonyme. 719 sessions ont `client_id` à NULL. |
+| `commandes.commande_id` → `lignes_commandes.commande_id` | FK `lignes_commandes_commande_id_fkey` | Une commande possède une ou plusieurs lignes ; aucune commande sans ligne n'a été trouvée. |
+| `produits.produit_id` → `lignes_commandes.produit_id` | FK `lignes_commandes_produit_id_fkey` | Un produit peut apparaître dans plusieurs lignes de commande. |
+| `commandes.commande_id` ← `sessions.commande_id` | FK `sessions_commande_id_fkey` et UNIQUE `sessions_commande_id_key` | Une session peut être sans commande ou liée à une commande ; une commande ne peut être associée qu'à une seule session. Les 395 commandes sont associées à une session dans le jeu fourni. |
 
-## Écart important entre l'énoncé et les fichiers
+## 3. Écart entre le PDF et les CSV fournis
 
-Le dictionnaire du PDF présente `commandes.session_id → sessions.session_id`. Or `commandes.csv` ne contient pas `session_id`. Le fichier `sessions.csv` contient `commande_id`, et `LISEZ_MOI.txt` recommande explicitement la relation inverse : `sessions.commande_id → commandes.commande_id`.
+Le dictionnaire du PDF présente la relation `commandes.session_id → sessions.session_id`. Or `commandes.csv` ne contient pas de colonne `session_id`. C'est `sessions.csv` qui contient `commande_id`, et le fichier `LISEZ_MOI.txt` décrit la relation réelle `sessions.commande_id → commandes.commande_id`.
 
-Le modèle physique retient donc la clé réellement présente : `sessions.commande_id` est une clé étrangère nullable et UNIQUE vers `commandes.commande_id`. Les données vérifiées montrent 395 références non nulles, 395 commandes distinctes associées et aucune commande non rattachée.
+Le modèle physique retient donc la clé réellement présente : `sessions.commande_id` est une clé étrangère nullable et UNIQUE vers `commandes.commande_id`. Les contrôles exécutés ont confirmé zéro commande sans session et zéro incohérence entre `achat_effectue` et `commande_id`.
 
-## Choix de types
+## 4. Types et nullabilité
 
 - Identifiants : `VARCHAR(10)`.
-- `date_inscription` : `DATE`.
-- `date_session`, `date_commande` : `TIMESTAMP`, car le CSV comprend une heure.
-- Montants et prix : `NUMERIC(12,2)`.
+- `clients.date_inscription` : `DATE`.
+- `sessions.date_session` et `commandes.date_commande` : `TIMESTAMP WITHOUT TIME ZONE`.
+- Montants, prix et coûts : `NUMERIC(12,2)`.
 - Quantité : `INTEGER`.
 - Remise en pourcentage : `NUMERIC(5,2)`.
-- Étapes du funnel : `BOOLEAN` (le CSV source encode les valeurs en 0/1).
+- Étapes du funnel : `BOOLEAN`.
+- Les champs sont `NOT NULL` par défaut, à l'exception de `sessions.client_id` et `sessions.commande_id`, qui sont nullable conformément au parcours utilisateur.
 
-## Mesures monétaires : ne pas mélanger les périmètres
+### Justification des TIMESTAMP
+
+Le contrôle horaire a confirmé que 3 599 sessions sur 3 600 et les 395 commandes possèdent une heure différente de minuit. Les valeurs sources sont donc conservées en `TIMESTAMP WITHOUT TIME ZONE` afin de ne pas perdre l'heure. Pour les agrégations journalières ou mensuelles, les requêtes analytiques dériveront une date calendaire avec `date_session::date` ou `date_commande::date`. Ce choix est documenté comme une adaptation justifiée à la donnée réelle, par rapport à la consigne générale du sujet de typer les dates en `DATE`.
+
+## 5. Contraintes PostgreSQL vérifiées
+
+La requête sur `pg_constraint` a retourné 24 contraintes pour les cinq tables :
+
+| Type | Nombre | Fonction |
+|---|---:|---|
+| PRIMARY KEY | 5 | Une clé primaire par table. |
+| FOREIGN KEY | 5 | Intégrité des références inter-tables. |
+| UNIQUE | 1 | Unicité de `sessions.commande_id`. |
+| CHECK | 13 | Contrôles de domaine et cohérence du funnel. |
+| **Total** | **24** | |
+
+Les contraintes CHECK couvrent notamment les valeurs non négatives des prix, coûts et montants, la positivité des quantités, la plage de remise [0,100], les statuts autorisés et le caractère cumulatif du funnel.
+
+## 6. Mesures monétaires : périmètres distincts
 
 Pour une ligne de commande :
 
-`revenu_net_ligne = quantite × prix_unitaire × (1 - remise_pct / 100)`
+```text
+revenu_net_ligne = quantite × prix_unitaire × (1 - remise_pct / 100)
+```
 
-Le contrôle effectué sur les 395 commandes confirme :
+Les contrôles exécutés sur les 395 commandes confirment :
 
-`montant_total_commande = somme(revenu_net_ligne) + frais_livraison`
+```text
+montant_total_commande = somme(revenu_net_ligne) + frais_livraison
+montant_remise = somme des remises calculées sur les lignes
+```
 
-`montant_remise` correspond à la somme des remises calculées sur les lignes. Il ne faut donc pas la soustraire une deuxième fois du revenu net des lignes.
+Les deux réconciliations n'ont présenté aucun écart, après arrondi à deux décimales. Il ne faut donc pas soustraire une deuxième fois `montant_remise` du revenu net des lignes.
 
-Pour le CA global, appliquer la règle du sujet : somme de `commandes.montant_total` en excluant le statut `Annulée`. Pour le revenu par catégorie, agréger le revenu net des lignes produit ; ne pas attribuer les frais de livraison à une catégorie sans règle métier d'allocation.
+Pour le chiffre d'affaires global, appliquer la règle du sujet : somme de `commandes.montant_total` en excluant le statut `Annulée`. Pour le revenu par catégorie, agréger le revenu net des lignes produit ; ne pas attribuer les frais de livraison à une catégorie sans règle métier d'allocation.

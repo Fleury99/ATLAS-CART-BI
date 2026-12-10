@@ -70,3 +70,54 @@ SELECT statut_commande, COUNT(*) AS nombre_commandes
 FROM commandes
 GROUP BY statut_commande
 ORDER BY statut_commande;
+
+-- 10. Audit des heures conservées dans les colonnes temporelles.
+SELECT
+    'sessions.date_session' AS colonne,
+    COUNT(*) AS total,
+    COUNT(*) FILTER (
+        WHERE date_session::time <> TIME '00:00:00'
+    ) AS avec_heure
+FROM sessions
+UNION ALL
+SELECT
+    'commandes.date_commande',
+    COUNT(*),
+    COUNT(*) FILTER (
+        WHERE date_commande::time <> TIME '00:00:00'
+    )
+FROM commandes;
+
+-- 11. Inventaire des contraintes sur les cinq tables.
+SELECT
+    CASE contype
+        WHEN 'p' THEN 'PRIMARY KEY'
+        WHEN 'f' THEN 'FOREIGN KEY'
+        WHEN 'u' THEN 'UNIQUE'
+        WHEN 'c' THEN 'CHECK'
+        ELSE contype::text
+    END AS type_contrainte,
+    COUNT(*) AS nombre
+FROM pg_constraint
+WHERE conrelid IN (
+    'public.clients'::regclass,
+    'public.produits'::regclass,
+    'public.sessions'::regclass,
+    'public.commandes'::regclass,
+    'public.lignes_commandes'::regclass
+)
+GROUP BY contype
+ORDER BY type_contrainte;
+
+-- 12. Inventaire des types et de la nullabilité déclarés dans le schéma public.
+SELECT
+    table_name,
+    column_name,
+    data_type,
+    is_nullable
+FROM information_schema.columns
+WHERE table_schema = 'public'
+  AND table_name IN (
+      'clients', 'produits', 'sessions', 'commandes', 'lignes_commandes'
+  )
+ORDER BY table_name, ordinal_position;

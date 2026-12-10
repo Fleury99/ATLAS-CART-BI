@@ -1,6 +1,6 @@
 # AtlasCart BI — Pilotage décisionnel d'une boutique e-commerce marocaine
 
-**Projet de BI & Datavisualisation avancée**  
+**Projet de BI & Datavisualisation avancée — B3 IA & Data, Ynov Casablanca**  
 **Outil BI : Metabase Open Source · Base analytique : PostgreSQL · Environnement : Docker Compose**
 
 > AtlasCart est le nom de marque fictif retenu pour le cas pédagogique fourni. Il ne modifie ni le périmètre, ni les données, ni les objectifs du sujet officiel.
@@ -79,7 +79,7 @@ Le projet est piloté par Compose : les commandes et les conteneurs restent iden
 ### Linux
 
 ```bash
-git clone https://github.com/Fleury99/ATLAS-CART-BI.git
+git clone https://github.com/VOTRE-COMPTE/ATLAS-CART-BI.git
 cd ATLAS-CART-BI
 cp .env.example .env
 ```
@@ -95,7 +95,7 @@ docker compose ps
 ### Windows — PowerShell
 
 ```powershell
-git clone https://github.com/Fleury99/ATLAS-CART-BI.git
+git clone https://github.com/VOTRE-COMPTE/ATLAS-CART-BI.git
 Set-Location ATLAS-CART-BI
 Copy-Item .env.example .env
 ```
@@ -107,6 +107,8 @@ docker compose config --quiet
 docker compose up -d
 docker compose ps
 ```
+
+> Le lien `https://github.com/VOTRE-COMPTE/ATLAS-CART-BI.git` est un modèle : remplacez `VOTRE-COMPTE` par le compte GitHub qui héberge réellement le dépôt.
 
 ## 6. Accès aux services
 
@@ -159,6 +161,12 @@ Cette commande supprime le volume PostgreSQL, donc la base e-commerce **et** la 
 
 Voir `docs/data_dictionary.md`, `docs/data_model.md`, `docs/data_quality.md` et `docs/architecture.md`.
 
+## État de validation technique — 10 décembre 2026
+
+L'environnement local a été démarré sur Ubuntu avec Docker Compose. PostgreSQL est `healthy`, Metabase répond `HTTP 200` sur `/api/health`, et les cinq tables contiennent 5 182 lignes au total (500 clients, 12 produits, 3 600 sessions, 395 commandes et 675 lignes de commande). Les contrôles de cohérence et les contraintes sont détaillés dans `docs/data_quality.md`.
+
+Les horodatages de session et de commande sont conservés en `TIMESTAMP WITHOUT TIME ZONE`, car les CSV contiennent une heure effective. Les vues analytiques dériveront une date (`::date`) pour les agrégations calendaires. Cette décision et les écarts constatés entre le dictionnaire du sujet et les CSV sont documentés.
+
 ## 9. Publier le dépôt sur GitHub
 
 Créez un dépôt vide sur GitHub, puis depuis la racine du projet :
@@ -169,7 +177,7 @@ git add .
 git status  # vérifier que .env n'est pas listé
 git commit -m "chore: initialisation du socle AtlasCart BI"
 git branch -M main
-git remote add origin https://github.com/Fleury99/ATLAS-CART-BI.git
+git remote add origin https://github.com/VOTRE-COMPTE/ATLAS-CART-BI.git
 git push -u origin main
 ```
 
