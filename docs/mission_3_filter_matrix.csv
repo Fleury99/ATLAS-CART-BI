@@ -1,0 +1,8 @@
+Filtre,Champ source,Cartes reliées,Cartes non reliées,Justification
+Période,commandes.date_commande,"KPI financiers; CA mensuel; CA par canal; CA par appareil; revenu catégorie; annulation; marge",Cohortes; comparaison annuelle,"Ne pas filtrer la première commande avant de calculer les cohortes; comparaison annuelle fixe 2024-2025"
+Période,sessions.date_session,"KPI conversion; funnel",Cohortes; comparaison annuelle,"Le funnel utilise la date de session et non la date de commande"
+Canal,commandes.canal_acquisition,"KPI financiers; ventes mensuelles; CA par canal; CA par appareil; catégorie; annulation; marge; comparaison annuelle",Funnel sans variable session,"Dimension prise sur la commande"
+Canal,sessions.canal_acquisition,"KPI conversion; funnel",Cohortes,"Dimension prise sur la session; cohorte historique non filtrée"
+Appareil,commandes.device,"KPI financiers; ventes mensuelles; CA par canal; CA par appareil; catégorie; annulation; marge; comparaison annuelle",Aucun sur les commandes compatibles,"Dimension prise sur la commande"
+Appareil,sessions.device,"KPI conversion; funnel",Cohortes,"Dimension prise sur la session"
+Catégorie,produits.categorie,"Revenu par catégorie; marge brute",KPI CA total de commande; funnel; cohortes,"La catégorie n'est pas attribuable à toutes les sessions ni au CA total d'une commande multi-catégories"

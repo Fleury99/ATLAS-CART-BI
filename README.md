@@ -230,3 +230,10 @@ Remplacez `VOTRE-COMPTE` par le compte ou l'organisation qui héberge le dépôt
 4. Note d'interprétation avec constats chiffrés, recommandations et limites.
 
 Le dépôt GitHub facilite la collaboration et la reproduction technique ; il ne remplace aucun des quatre livrables ci-dessus.
+
+## Questions SQL interactives et dashboard Metabase
+
+- Les requêtes analytiques de référence exécutables avec `psql` sont dans `database/queries/`.
+- Les variantes paramétrées destinées aux questions SQL natives Metabase sont dans `database/metabase_questions/`.
+- Les paramètres `{{...}}` doivent être configurés dans Metabase en **Field Filter** et mappés aux colonnes indiquées dans le README de ce dossier. Ces fichiers à paramètres ne s'exécutent pas directement avec `psql`.
+- Le plan détaillé de construction du dashboard est dans `docs/mission_3_dashboard_plan.md`.
