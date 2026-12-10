@@ -167,7 +167,37 @@ L'environnement local a été démarré sur Ubuntu avec Docker Compose. PostgreS
 
 Les horodatages de session et de commande sont conservés en `TIMESTAMP WITHOUT TIME ZONE`, car les CSV contiennent une heure effective. Les vues analytiques dériveront une date (`::date`) pour les agrégations calendaires. Cette décision et les écarts constatés entre le dictionnaire du sujet et les CSV sont documentés.
 
-## 9. Publier le dépôt sur GitHub
+## 9. Mission 2 — Indicateurs analytiques SQL
+
+Les requêtes de construction des indicateurs sont conservées séparément dans `database/queries/`.
+Elles sont conçues pour être exécutées dans PostgreSQL puis enregistrées comme questions SQL dans Metabase.
+
+| Fichier | Contenu |
+|---|---|
+| `01_kpi_executifs.sql` | CA, commandes valides, acheteurs, panier moyen et conversion |
+| `02_funnel_conversion.sql` | Volumes et conversions entre étapes |
+| `03_ca_mensuel.sql` | CA mensuel |
+| `04_ca_par_canal.sql` | CA par canal |
+| `05_ca_par_appareil.sql` | CA par appareil |
+| `06_revenu_par_categorie.sql` | Revenu net produit par catégorie |
+| `07_cohortes_retention.sql` | Cohortes et rétention M+1 à M+3 |
+| `08_comparaison_2025_vs_2024.sql` | Écarts absolus et relatifs mois par mois |
+| `09_taux_annulation.sql` | Taux d'annulation |
+| `10_marge_brute_estimee.sql` | Marge brute estimée sur les produits |
+
+Exemple d'exécution :
+
+```bash
+docker compose exec -T postgres \
+  psql -U atlas_admin -d atlas_cart_bi \
+  -v ON_ERROR_STOP=1 \
+  -f /workspace/database/queries/01_kpi_executifs.sql
+```
+
+Les définitions, périmètres et précautions de calcul sont détaillés dans `docs/mission_2_methodology.md`.
+Les valeurs de référence calculées à partir des CSV d'origine sont dans `docs/mission_2_reference_results.md`.
+
+## 10. Publier le dépôt sur GitHub
 
 Créez un dépôt vide sur GitHub, puis depuis la racine du projet :
 
@@ -183,7 +213,7 @@ git push -u origin main
 
 Remplacez `VOTRE-COMPTE` par le compte ou l'organisation qui héberge le dépôt. Un dépôt privé est préférable pendant le travail en binôme ; vous pourrez décider de le rendre public après vérification des droits de diffusion.
 
-## 10. Collaboration et sécurité
+## 11. Collaboration et sécurité
 
 - Ne jamais ajouter `.env` au dépôt Git : il est ignoré par `.gitignore`.
 - Ne jamais publier les mots de passe, exports de la base applicative ou fichiers de sauvegarde contenant les comptes Metabase.
@@ -191,7 +221,7 @@ Remplacez `VOTRE-COMPTE` par le compte ou l'organisation qui héberge le dépôt
 - Les supports de cours et le sujet PDF de l'enseignante ne sont pas copiés dans ce dépôt ; ajoutez-les uniquement si leur diffusion a été explicitement autorisée.
 - Faites des commits ciblés et documentez les modifications SQL.
 
-## 11. Livrables académiques visés
+## 12. Livrables académiques visés
 
 1. Schéma du modèle de données et description des contrôles qualité.
 2. Questions analytiques sauvegardées dans Metabase et dashboard final.
