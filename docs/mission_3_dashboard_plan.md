@@ -2,13 +2,13 @@
 
 ## Objectif officiel
 
-Créer une collection « Projet – Pilotage e-commerce – Équipe X », enregistrer des questions explicites, puis construire un dashboard organisé en trois zones : Synthèse exécutive, Acquisition & conversion, Clients & rétention. Le dashboard doit comporter au minimum cinq KPI, quatre visualisations et des filtres dynamiques période, canal, catégorie et appareil.
+Créer une collection « Projet – Pilotage e-commerce – Équipe SpaceData », enregistrer des questions explicites, puis construire un dashboard organisé en trois zones : Synthèse exécutive, Acquisition & conversion, Clients & rétention. Le dashboard doit comporter au minimum cinq KPI, quatre visualisations et des filtres dynamiques période, canal, catégorie et appareil.
 
 ## Ordre conseillé de construction
 
 ### Étape 1 — Collection
 
-Créer dans Metabase la collection `Projet – Pilotage e-commerce – Équipe X` (remplacer X par le numéro d'équipe si connu). Toutes les questions et le dashboard AtlasCart doivent y être sauvegardés.
+Créer dans Metabase la collection `Projet – Pilotage e-commerce – Équipe SpaceData` (utiliser le nom de l'équipe SpaceData). Toutes les questions et le dashboard AtlasCart doivent y être sauvegardés.
 
 ### Étape 2 — Questions KPI
 

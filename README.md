@@ -237,3 +237,8 @@ Le dépôt GitHub facilite la collaboration et la reproduction technique ; il ne
 - Les variantes paramétrées destinées aux questions SQL natives Metabase sont dans `database/metabase_questions/`.
 - Les paramètres `{{...}}` doivent être configurés dans Metabase en **Field Filter** et mappés aux colonnes indiquées dans le README de ce dossier. Ces fichiers à paramètres ne s'exécutent pas directement avec `psql`.
 - Le plan détaillé de construction du dashboard est dans `docs/mission_3_dashboard_plan.md`.
+
+
+## Collection Metabase
+
+Nom retenu : `Projet – Pilotage e-commerce – Équipe SpaceData`. Voir `docs/mission_3_collection.md` pour la justification et la procédure de renommage.

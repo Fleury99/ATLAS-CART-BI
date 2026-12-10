@@ -7,7 +7,7 @@ Les dix requêtes validées dans `database/queries/` restent les références an
 ## Avant de créer les questions
 
 1. Ouvrir Metabase et sélectionner la base `AtlasCart BI` (`atlas_cart_bi`).
-2. Créer la collection `Projet – Pilotage e-commerce – Équipe X` (remplacer X par le numéro réel de l'équipe si nécessaire).
+2. Créer la collection `Projet – Pilotage e-commerce – Équipe SpaceData` (utiliser le nom de l'équipe SpaceData).
 3. Depuis **Nouvelle question → Requête SQL**, coller le contenu d'un fichier de ce dossier.
 4. Pour chaque variable, sélectionner **Type de variable : Filtre de champ (Field Filter)**, puis mapper au champ indiqué ci-dessous.
 5. Les filtres restent facultatifs : ne pas activer `Obligatoire`.
