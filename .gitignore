@@ -1,0 +1,20 @@
+# Secrets et configuration locale
+.env
+.env.*
+!.env.example
+
+# Données persistantes générées par Docker
+postgres_data/
+metabase_data/
+
+# Système / éditeurs
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.log
+
+# Environnements Python éventuels
+.venv/
+__pycache__/

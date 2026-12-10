@@ -1,0 +1,50 @@
+name: atlascart-bi
+
+services:
+  postgres:
+    image: postgres:17.12-alpine
+    container_name: atlascart-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: atlas_admin
+      POSTGRES_PASSWORD: ${POSTGRES_ADMIN_PASSWORD:?Définissez POSTGRES_ADMIN_PASSWORD dans .env}
+      POSTGRES_DB: atlas_cart_bi
+      MB_DB_PASSWORD: ${MB_DB_PASSWORD:?Définissez MB_DB_PASSWORD dans .env}
+      BI_DB_PASSWORD: ${BI_DB_PASSWORD:?Définissez BI_DB_PASSWORD dans .env}
+    ports:
+      - "127.0.0.1:${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./data:/data:ro
+      - ./database/init:/docker-entrypoint-initdb.d:ro
+      - ./database:/workspace/database:ro
+    shm_size: 64mb
+    mem_limit: 512m
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U atlas_admin -d atlas_cart_bi"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 10s
+
+  metabase:
+    image: metabase/metabase:v0.64.11
+    container_name: atlascart-metabase
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      MB_DB_TYPE: postgres
+      MB_DB_DBNAME: metabase_app
+      MB_DB_PORT: 5432
+      MB_DB_USER: metabase_app
+      MB_DB_PASS: ${MB_DB_PASSWORD:?Définissez MB_DB_PASSWORD dans .env}
+      MB_DB_HOST: postgres
+      JAVA_TOOL_OPTIONS: -Xms256m -Xmx768m
+    ports:
+      - "127.0.0.1:${METABASE_PORT:-3000}:3000"
+    mem_limit: 1280m
+
+volumes:
+  postgres_data:

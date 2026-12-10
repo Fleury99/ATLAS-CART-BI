@@ -1,0 +1,13 @@
+﻿produit_id;nom_produit;categorie;prix_unitaire;cout_unitaire
+P001;Casque Bluetooth;Électronique;399;220
+P002;Souris sans fil;Informatique;149;65
+P003;Clavier mécanique;Informatique;549;310
+P004;Montre connectée;Électronique;799;470
+P005;Sac à dos urbain;Accessoires;279;125
+P006;Gourde isotherme;Maison;99;35
+P007;Lampe de bureau LED;Maison;189;82
+P008;T-shirt basique;Mode;129;48
+P009;Sweat-shirt;Mode;249;105
+P010;Chaussures sport;Mode;599;330
+P011;Crème hydratante;Beauté;159;72
+P012;Sérum visage;Beauté;229;105

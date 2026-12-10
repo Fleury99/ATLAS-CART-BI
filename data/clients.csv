@@ -1,0 +1,501 @@
+﻿client_id;prenom;nom;ville;region;date_inscription;segment_client
+C0001;Hamza;Tazi;Rabat;Rabat-Salé-Kénitra;2023-02-21;Nouveau
+C0002;Aya;Alaoui;Rabat;Rabat-Salé-Kénitra;2023-06-28;Nouveau
+C0003;Hajar;Mansouri;Fès;Fès-Meknès;2024-04-21;Nouveau
+C0004;Imane;Berrada;Fès;Fès-Meknès;2025-05-09;Régulier
+C0005;Aya;Idrissi;Casablanca;Casablanca-Settat;2023-11-23;Nouveau
+C0006;Salma;Bennani;Fès;Fès-Meknès;2024-11-20;Nouveau
+C0007;Hamza;Alaoui;Agadir;Souss-Massa;2024-12-05;Régulier
+C0008;Karim;Bennani;Kénitra;Rabat-Salé-Kénitra;2023-09-13;Régulier
+C0009;Omar;Ouazzani;Tétouan;Tanger-Tétouan-Al Hoceïma;2025-01-10;Nouveau
+C0010;Youssef;Tazi;Fès;Fès-Meknès;2024-08-15;Régulier
+C0011;Rania;Kettani;Meknès;Fès-Meknès;2024-07-23;Régulier
+C0012;Lina;Tazi;Marrakech;Marrakech-Safi;2025-01-28;Régulier
+C0013;Soufiane;Ouazzani;Rabat;Rabat-Salé-Kénitra;2023-12-17;Nouveau
+C0014;Hamza;Kettani;Oujda;Oriental;2025-02-16;Régulier
+C0015;Sara;Tazi;Fès;Fès-Meknès;2024-10-26;Régulier
+C0016;Hamza;Bennani;Agadir;Souss-Massa;2025-04-01;Nouveau
+C0017;Omar;Kettani;Tétouan;Tanger-Tétouan-Al Hoceïma;2024-10-06;Régulier
+C0018;Hamza;El Fassi;Oujda;Oriental;2023-10-20;Nouveau
+C0019;Aya;Mansouri;Kénitra;Rabat-Salé-Kénitra;2024-06-22;Nouveau
+C0020;Hajar;Berrada;Fès;Fès-Meknès;2023-10-11;Nouveau
+C0021;Mehdi;Kettani;Casablanca;Casablanca-Settat;2023-08-13;Nouveau
+C0022;Karim;Lahlou;Meknès;Fès-Meknès;2023-05-11;Régulier
+C0023;Soufiane;Alaoui;Oujda;Oriental;2024-05-29;Régulier
+C0024;Anas;Bennani;Rabat;Rabat-Salé-Kénitra;2024-06-30;Nouveau
+C0025;Amine;Ouazzani;Marrakech;Marrakech-Safi;2025-07-18;Régulier
+C0026;Nadia;Chraibi;Tanger;Tanger-Tétouan-Al Hoceïma;2025-10-22;Premium
+C0027;Omar;El Fassi;Tanger;Tanger-Tétouan-Al Hoceïma;2025-11-05;Nouveau
+C0028;Anas;Berrada;Marrakech;Marrakech-Safi;2023-01-02;Nouveau
+C0029;Imane;Alaoui;Agadir;Souss-Massa;2024-09-21;Nouveau
+C0030;Youssef;Ouazzani;Tétouan;Tanger-Tétouan-Al Hoceïma;2023-06-11;Régulier
+C0031;Mehdi;Kettani;Rabat;Rabat-Salé-Kénitra;2023-09-15;Régulier
+C0032;Hamza;Chraibi;Kénitra;Rabat-Salé-Kénitra;2023-12-05;Régulier
+C0033;Soufiane;Ouazzani;Meknès;Fès-Meknès;2024-03-09;Régulier
+C0034;Lina;Berrada;Tanger;Tanger-Tétouan-Al Hoceïma;2025-03-28;Premium
+C0035;Imane;Tazi;Oujda;Oriental;2023-09-05;Nouveau
+C0036;Imane;Alaoui;Casablanca;Casablanca-Settat;2024-04-16;Nouveau
+C0037;Youssef;Alaoui;Casablanca;Casablanca-Settat;2024-04-13;Régulier
+C0038;Imane;Amrani;Rabat;Rabat-Salé-Kénitra;2025-11-18;Régulier
+C0039;Adil;Tazi;Fès;Fès-Meknès;2023-09-28;Régulier
+C0040;Salma;Bennani;Meknès;Fès-Meknès;2024-01-25;Régulier
+C0041;Aya;Berrada;Agadir;Souss-Massa;2025-05-17;Régulier
+C0042;Sara;Lahlou;Casablanca;Casablanca-Settat;2023-07-21;Régulier
+C0043;Omar;Tazi;Rabat;Rabat-Salé-Kénitra;2024-05-24;Régulier
+C0044;Nadia;Amrani;Marrakech;Marrakech-Safi;2025-05-14;Régulier
+C0045;Soufiane;Bennani;Rabat;Rabat-Salé-Kénitra;2025-06-26;Nouveau
+C0046;Youssef;Tazi;Kénitra;Rabat-Salé-Kénitra;2023-01-31;Nouveau
+C0047;Omar;Lahlou;Oujda;Oriental;2025-09-12;Premium
+C0048;Amine;Lahlou;Marrakech;Marrakech-Safi;2025-02-15;Nouveau
+C0049;Aya;Ouazzani;Oujda;Oriental;2024-08-07;Premium
+C0050;Mehdi;Tazi;Kénitra;Rabat-Salé-Kénitra;2025-09-23;Nouveau
+C0051;Anas;Alaoui;Casablanca;Casablanca-Settat;2023-05-05;Nouveau
+C0052;Hajar;El Fassi;Oujda;Oriental;2025-10-26;Nouveau
+C0053;Nadia;Bennani;Kénitra;Rabat-Salé-Kénitra;2023-06-14;Régulier
+C0054;Salma;Mansouri;Fès;Fès-Meknès;2025-04-06;Nouveau
+C0055;Youssef;Lahlou;Tétouan;Tanger-Tétouan-Al Hoceïma;2023-03-23;Régulier
+C0056;Anas;Amrani;Tétouan;Tanger-Tétouan-Al Hoceïma;2025-12-06;Nouveau
+C0057;Hamza;Lahlou;Agadir;Souss-Massa;2024-05-03;Nouveau
+C0058;Anas;Bennani;Tanger;Tanger-Tétouan-Al Hoceïma;2025-07-25;Nouveau
+C0059;Youssef;Chraibi;Tétouan;Tanger-Tétouan-Al Hoceïma;2023-07-24;Nouveau
+C0060;Lina;Bennani;Tanger;Tanger-Tétouan-Al Hoceïma;2023-09-29;Régulier
+C0061;Nadia;Berrada;Agadir;Souss-Massa;2024-08-06;Régulier
+C0062;Soufiane;Amrani;Tanger;Tanger-Tétouan-Al Hoceïma;2023-01-17;Premium
+C0063;Hamza;Bennani;Rabat;Rabat-Salé-Kénitra;2023-10-03;Premium
+C0064;Hamza;Amrani;Kénitra;Rabat-Salé-Kénitra;2023-11-15;Régulier
+C0065;Hamza;Chraibi;Agadir;Souss-Massa;2024-02-21;Régulier
+C0066;Aya;Amrani;Casablanca;Casablanca-Settat;2023-07-09;Nouveau
+C0067;Hamza;El Fassi;Agadir;Souss-Massa;2023-09-25;Régulier
+C0068;Soufiane;Alaoui;Kénitra;Rabat-Salé-Kénitra;2025-05-25;Nouveau
+C0069;Lina;Mansouri;Marrakech;Marrakech-Safi;2023-03-15;Régulier
+C0070;Sara;Amrani;Meknès;Fès-Meknès;2023-09-19;Nouveau
+C0071;Omar;Kettani;Casablanca;Casablanca-Settat;2025-01-02;Nouveau
+C0072;Soufiane;Lahlou;Rabat;Rabat-Salé-Kénitra;2024-12-25;Premium
+C0073;Nadia;El Fassi;Marrakech;Marrakech-Safi;2024-04-29;Premium
+C0074;Anas;Lahlou;Casablanca;Casablanca-Settat;2024-01-03;Régulier
+C0075;Nadia;Ouazzani;Fès;Fès-Meknès;2024-06-30;Nouveau
+C0076;Imane;Tazi;Casablanca;Casablanca-Settat;2025-08-21;Régulier
+C0077;Meryem;Tazi;Oujda;Oriental;2024-12-17;Nouveau
+C0078;Anas;Amrani;Fès;Fès-Meknès;2025-03-27;Régulier
+C0079;Hajar;Lahlou;Tanger;Tanger-Tétouan-Al Hoceïma;2024-12-20;Régulier
+C0080;Amine;Bennani;Kénitra;Rabat-Salé-Kénitra;2024-11-09;Régulier
+C0081;Hamza;Alaoui;Tanger;Tanger-Tétouan-Al Hoceïma;2024-01-01;Nouveau
+C0082;Anas;Lahlou;Meknès;Fès-Meknès;2024-12-08;Régulier
+C0083;Karim;Mansouri;Kénitra;Rabat-Salé-Kénitra;2023-08-25;Nouveau
+C0084;Amine;Chraibi;Casablanca;Casablanca-Settat;2025-06-12;Premium
+C0085;Lina;Lahlou;Kénitra;Rabat-Salé-Kénitra;2024-02-08;Nouveau
+C0086;Salma;Ouazzani;Agadir;Souss-Massa;2024-10-04;Premium
+C0087;Aya;Idrissi;Kénitra;Rabat-Salé-Kénitra;2024-09-25;Nouveau
+C0088;Omar;Lahlou;Tanger;Tanger-Tétouan-Al Hoceïma;2023-09-18;Régulier
+C0089;Meryem;Lahlou;Meknès;Fès-Meknès;2023-12-23;Régulier
+C0090;Meryem;Tazi;Casablanca;Casablanca-Settat;2024-09-14;Nouveau
+C0091;Rania;Berrada;Tétouan;Tanger-Tétouan-Al Hoceïma;2024-10-21;Nouveau
+C0092;Adil;Ouazzani;Fès;Fès-Meknès;2025-11-12;Nouveau
+C0093;Hajar;Kettani;Rabat;Rabat-Salé-Kénitra;2024-08-04;Régulier
+C0094;Imane;Kettani;Agadir;Souss-Massa;2023-07-11;Nouveau
+C0095;Amine;Alaoui;Fès;Fès-Meknès;2023-10-29;Nouveau
+C0096;Rania;Lahlou;Oujda;Oriental;2023-05-30;Premium
+C0097;Karim;Berrada;Tétouan;Tanger-Tétouan-Al Hoceïma;2024-02-03;Nouveau
+C0098;Salma;Lahlou;Marrakech;Marrakech-Safi;2023-01-12;Nouveau
+C0099;Sara;Chraibi;Kénitra;Rabat-Salé-Kénitra;2025-08-09;Nouveau
+C0100;Mehdi;Berrada;Rabat;Rabat-Salé-Kénitra;2025-07-23;Régulier
+C0101;Rania;Mansouri;Kénitra;Rabat-Salé-Kénitra;2024-10-11;Régulier
+C0102;Soufiane;Berrada;Kénitra;Rabat-Salé-Kénitra;2025-05-23;Premium
+C0103;Hamza;Tazi;Oujda;Oriental;2025-07-10;Régulier
+C0104;Adil;Kettani;Tanger;Tanger-Tétouan-Al Hoceïma;2025-12-03;Nouveau
+C0105;Meryem;Tazi;Oujda;Oriental;2023-06-08;Nouveau
+C0106;Mehdi;El Fassi;Agadir;Souss-Massa;2023-06-15;Nouveau
+C0107;Youssef;Lahlou;Marrakech;Marrakech-Safi;2024-03-14;Nouveau
+C0108;Aya;Alaoui;Kénitra;Rabat-Salé-Kénitra;2025-08-12;Nouveau
+C0109;Amine;Mansouri;Meknès;Fès-Meknès;2025-03-08;Nouveau
+C0110;Meryem;Lahlou;Casablanca;Casablanca-Settat;2024-12-21;Régulier
+C0111;Adil;Tazi;Meknès;Fès-Meknès;2024-03-27;Nouveau
+C0112;Karim;Idrissi;Oujda;Oriental;2023-03-01;Régulier
+C0113;Rania;El Fassi;Meknès;Fès-Meknès;2023-12-05;Premium
+C0114;Karim;Mansouri;Kénitra;Rabat-Salé-Kénitra;2023-02-25;Régulier
+C0115;Aya;El Fassi;Casablanca;Casablanca-Settat;2023-06-21;Régulier
+C0116;Hamza;Lahlou;Marrakech;Marrakech-Safi;2023-04-13;Nouveau
+C0117;Anas;Lahlou;Oujda;Oriental;2024-10-31;Nouveau
+C0118;Youssef;Berrada;Meknès;Fès-Meknès;2024-05-31;Nouveau
+C0119;Lina;Tazi;Kénitra;Rabat-Salé-Kénitra;2023-04-17;Régulier
+C0120;Imane;Tazi;Casablanca;Casablanca-Settat;2023-03-05;Régulier
+C0121;Imane;El Fassi;Tétouan;Tanger-Tétouan-Al Hoceïma;2023-11-09;Régulier
+C0122;Rania;Ouazzani;Rabat;Rabat-Salé-Kénitra;2024-03-22;Nouveau
+C0123;Salma;El Fassi;Agadir;Souss-Massa;2023-12-10;Premium
+C0124;Meryem;Mansouri;Rabat;Rabat-Salé-Kénitra;2023-02-22;Régulier
+C0125;Omar;Bennani;Meknès;Fès-Meknès;2025-03-23;Régulier
+C0126;Meryem;Kettani;Fès;Fès-Meknès;2023-07-28;Régulier
+C0127;Lina;Chraibi;Rabat;Rabat-Salé-Kénitra;2023-03-26;Nouveau
+C0128;Hajar;Kettani;Agadir;Souss-Massa;2023-05-22;Nouveau
+C0129;Salma;Lahlou;Meknès;Fès-Meknès;2025-09-30;Premium
+C0130;Aya;El Fassi;Oujda;Oriental;2023-11-10;Régulier
+C0131;Rania;Lahlou;Tanger;Tanger-Tétouan-Al Hoceïma;2025-09-17;Régulier
+C0132;Anas;Tazi;Tétouan;Tanger-Tétouan-Al Hoceïma;2024-07-03;Régulier
+C0133;Rania;Tazi;Rabat;Rabat-Salé-Kénitra;2024-07-25;Régulier
+C0134;Anas;Alaoui;Tétouan;Tanger-Tétouan-Al Hoceïma;2025-02-15;Régulier
+C0135;Adil;Tazi;Agadir;Souss-Massa;2024-01-08;Nouveau
+C0136;Hamza;Mansouri;Tanger;Tanger-Tétouan-Al Hoceïma;2024-11-28;Régulier
+C0137;Hajar;Tazi;Tanger;Tanger-Tétouan-Al Hoceïma;2023-01-21;Nouveau
+C0138;Soufiane;Tazi;Meknès;Fès-Meknès;2025-09-27;Régulier
+C0139;Amine;Bennani;Oujda;Oriental;2025-07-06;Nouveau
+C0140;Meryem;Kettani;Meknès;Fès-Meknès;2024-05-13;Régulier
+C0141;Aya;Ouazzani;Oujda;Oriental;2024-12-05;Régulier
+C0142;Hamza;Amrani;Agadir;Souss-Massa;2025-07-18;Nouveau
+C0143;Anas;Bennani;Rabat;Rabat-Salé-Kénitra;2024-01-30;Régulier
+C0144;Omar;Ouazzani;Marrakech;Marrakech-Safi;2024-01-28;Régulier
+C0145;Meryem;Bennani;Tétouan;Tanger-Tétouan-Al Hoceïma;2025-12-10;Régulier
+C0146;Lina;El Fassi;Tanger;Tanger-Tétouan-Al Hoceïma;2024-04-10;Nouveau
+C0147;Hamza;Alaoui;Kénitra;Rabat-Salé-Kénitra;2023-09-17;Premium
+C0148;Mehdi;Kettani;Kénitra;Rabat-Salé-Kénitra;2024-08-21;Régulier
+C0149;Amine;Mansouri;Oujda;Oriental;2023-07-30;Nouveau
+C0150;Anas;El Fassi;Oujda;Oriental;2025-06-21;Premium
+C0151;Salma;Bennani;Tanger;Tanger-Tétouan-Al Hoceïma;2025-09-05;Nouveau
+C0152;Mehdi;El Fassi;Rabat;Rabat-Salé-Kénitra;2023-04-20;Régulier
+C0153;Imane;Bennani;Tanger;Tanger-Tétouan-Al Hoceïma;2023-06-24;Régulier
+C0154;Hajar;Lahlou;Meknès;Fès-Meknès;2024-04-07;Régulier
+C0155;Aya;Amrani;Oujda;Oriental;2024-08-31;Régulier
+C0156;Omar;Kettani;Casablanca;Casablanca-Settat;2023-07-23;Nouveau
+C0157;Imane;El Fassi;Rabat;Rabat-Salé-Kénitra;2023-11-18;Régulier
+C0158;Aya;Berrada;Marrakech;Marrakech-Safi;2023-01-06;Régulier
+C0159;Sara;Tazi;Oujda;Oriental;2024-08-19;Nouveau
+C0160;Youssef;Kettani;Tanger;Tanger-Tétouan-Al Hoceïma;2025-07-18;Nouveau
+C0161;Aya;Bennani;Tanger;Tanger-Tétouan-Al Hoceïma;2024-02-10;Régulier
+C0162;Mehdi;Bennani;Marrakech;Marrakech-Safi;2024-06-28;Nouveau
+C0163;Rania;Bennani;Tanger;Tanger-Tétouan-Al Hoceïma;2024-08-14;Régulier
+C0164;Hamza;Chraibi;Tanger;Tanger-Tétouan-Al Hoceïma;2025-04-04;Régulier
+C0165;Sara;Lahlou;Oujda;Oriental;2023-06-14;Régulier
+C0166;Amine;Bennani;Tétouan;Tanger-Tétouan-Al Hoceïma;2024-05-27;Nouveau
+C0167;Hamza;Mansouri;Tétouan;Tanger-Tétouan-Al Hoceïma;2023-02-12;Nouveau
+C0168;Hajar;Kettani;Marrakech;Marrakech-Safi;2025-08-21;Nouveau
+C0169;Aya;Kettani;Tanger;Tanger-Tétouan-Al Hoceïma;2024-01-07;Régulier
+C0170;Lina;Lahlou;Rabat;Rabat-Salé-Kénitra;2025-08-20;Nouveau
+C0171;Anas;Lahlou;Rabat;Rabat-Salé-Kénitra;2023-11-26;Régulier
+C0172;Soufiane;Alaoui;Tanger;Tanger-Tétouan-Al Hoceïma;2025-03-31;Régulier
+C0173;Anas;Bennani;Agadir;Souss-Massa;2024-05-31;Premium
+C0174;Amine;Kettani;Meknès;Fès-Meknès;2025-11-19;Régulier
+C0175;Sara;Tazi;Oujda;Oriental;2025-04-26;Régulier
+C0176;Rania;Alaoui;Tétouan;Tanger-Tétouan-Al Hoceïma;2025-10-17;Nouveau
+C0177;Meryem;Berrada;Kénitra;Rabat-Salé-Kénitra;2023-09-26;Premium
+C0178;Amine;Kettani;Oujda;Oriental;2023-09-06;Régulier
+C0179;Meryem;Chraibi;Fès;Fès-Meknès;2023-11-21;Nouveau
+C0180;Imane;Bennani;Meknès;Fès-Meknès;2023-07-10;Régulier
+C0181;Adil;Ouazzani;Rabat;Rabat-Salé-Kénitra;2023-11-12;Nouveau
+C0182;Adil;Berrada;Tanger;Tanger-Tétouan-Al Hoceïma;2025-04-30;Nouveau
+C0183;Karim;Tazi;Kénitra;Rabat-Salé-Kénitra;2023-10-24;Premium
+C0184;Youssef;Amrani;Kénitra;Rabat-Salé-Kénitra;2023-10-07;Régulier
+C0185;Hajar;Amrani;Meknès;Fès-Meknès;2024-11-27;Régulier
+C0186;Adil;El Fassi;Tanger;Tanger-Tétouan-Al Hoceïma;2024-09-03;Nouveau
+C0187;Anas;Chraibi;Oujda;Oriental;2024-12-07;Régulier
+C0188;Anas;Tazi;Meknès;Fès-Meknès;2025-07-21;Premium
+C0189;Imane;Lahlou;Fès;Fès-Meknès;2025-02-23;Nouveau
+C0190;Karim;Kettani;Oujda;Oriental;2025-02-19;Régulier
+C0191;Sara;El Fassi;Marrakech;Marrakech-Safi;2025-10-11;Régulier
+C0192;Salma;Berrada;Tétouan;Tanger-Tétouan-Al Hoceïma;2024-11-10;Nouveau
+C0193;Mehdi;Lahlou;Oujda;Oriental;2023-02-01;Régulier
+C0194;Adil;Amrani;Marrakech;Marrakech-Safi;2023-06-03;Nouveau
+C0195;Anas;Kettani;Meknès;Fès-Meknès;2023-06-14;Régulier
+C0196;Adil;Chraibi;Meknès;Fès-Meknès;2024-10-10;Nouveau
+C0197;Meryem;Tazi;Rabat;Rabat-Salé-Kénitra;2024-04-25;Régulier
+C0198;Salma;Berrada;Meknès;Fès-Meknès;2023-07-21;Nouveau
+C0199;Sara;Idrissi;Tanger;Tanger-Tétouan-Al Hoceïma;2023-03-01;Régulier
+C0200;Lina;Lahlou;Tanger;Tanger-Tétouan-Al Hoceïma;2025-01-04;Nouveau
+C0201;Nadia;El Fassi;Kénitra;Rabat-Salé-Kénitra;2025-04-23;Nouveau
+C0202;Imane;Berrada;Tétouan;Tanger-Tétouan-Al Hoceïma;2025-02-22;Premium
+C0203;Rania;Kettani;Marrakech;Marrakech-Safi;2024-04-20;Nouveau
+C0204;Rania;Amrani;Tanger;Tanger-Tétouan-Al Hoceïma;2023-01-20;Régulier
+C0205;Rania;Idrissi;Marrakech;Marrakech-Safi;2023-06-01;Premium
+C0206;Hamza;Berrada;Tanger;Tanger-Tétouan-Al Hoceïma;2025-05-18;Régulier
+C0207;Adil;Bennani;Fès;Fès-Meknès;2025-02-26;Nouveau
+C0208;Meryem;Ouazzani;Tétouan;Tanger-Tétouan-Al Hoceïma;2025-01-05;Nouveau
+C0209;Amine;Mansouri;Meknès;Fès-Meknès;2024-07-16;Régulier
+C0210;Meryem;Tazi;Casablanca;Casablanca-Settat;2025-10-14;Régulier
+C0211;Omar;Mansouri;Agadir;Souss-Massa;2024-03-24;Nouveau
+C0212;Sara;Amrani;Marrakech;Marrakech-Safi;2023-07-18;Régulier
+C0213;Mehdi;Bennani;Casablanca;Casablanca-Settat;2025-01-17;Premium
+C0214;Nadia;Tazi;Agadir;Souss-Massa;2025-04-30;Nouveau
+C0215;Hajar;Chraibi;Kénitra;Rabat-Salé-Kénitra;2025-01-19;Premium
+C0216;Adil;Amrani;Marrakech;Marrakech-Safi;2024-06-10;Régulier
+C0217;Rania;Bennani;Agadir;Souss-Massa;2023-08-24;Nouveau
+C0218;Soufiane;Idrissi;Fès;Fès-Meknès;2025-03-24;Nouveau
+C0219;Hamza;Chraibi;Meknès;Fès-Meknès;2023-01-29;Nouveau
+C0220;Karim;Kettani;Agadir;Souss-Massa;2024-06-20;Premium
+C0221;Adil;Alaoui;Rabat;Rabat-Salé-Kénitra;2024-04-23;Régulier
+C0222;Imane;Kettani;Kénitra;Rabat-Salé-Kénitra;2024-11-02;Nouveau
+C0223;Aya;Bennani;Oujda;Oriental;2024-09-10;Nouveau
+C0224;Adil;Bennani;Casablanca;Casablanca-Settat;2024-09-15;Nouveau
+C0225;Karim;Berrada;Kénitra;Rabat-Salé-Kénitra;2023-10-05;Nouveau
+C0226;Mehdi;Lahlou;Kénitra;Rabat-Salé-Kénitra;2025-05-08;Régulier
+C0227;Hamza;Alaoui;Oujda;Oriental;2025-04-15;Régulier
+C0228;Rania;Tazi;Fès;Fès-Meknès;2025-06-27;Régulier
+C0229;Soufiane;Kettani;Rabat;Rabat-Salé-Kénitra;2025-01-22;Nouveau
+C0230;Omar;Bennani;Meknès;Fès-Meknès;2024-07-19;Premium
+C0231;Omar;Kettani;Oujda;Oriental;2023-07-07;Régulier
+C0232;Anas;Tazi;Casablanca;Casablanca-Settat;2023-04-14;Premium
+C0233;Youssef;Chraibi;Tétouan;Tanger-Tétouan-Al Hoceïma;2024-02-25;Nouveau
+C0234;Anas;El Fassi;Fès;Fès-Meknès;2024-04-22;Régulier
+C0235;Hamza;El Fassi;Tétouan;Tanger-Tétouan-Al Hoceïma;2023-01-06;Premium
+C0236;Nadia;Bennani;Kénitra;Rabat-Salé-Kénitra;2024-05-28;Régulier
+C0237;Amine;Idrissi;Casablanca;Casablanca-Settat;2023-09-27;Régulier
+C0238;Amine;El Fassi;Fès;Fès-Meknès;2024-10-25;Nouveau
+C0239;Hajar;Bennani;Marrakech;Marrakech-Safi;2025-05-12;Régulier
+C0240;Lina;Chraibi;Oujda;Oriental;2025-07-07;Régulier
+C0241;Imane;Mansouri;Oujda;Oriental;2025-10-28;Nouveau
+C0242;Rania;Kettani;Kénitra;Rabat-Salé-Kénitra;2024-09-09;Premium
+C0243;Karim;Lahlou;Casablanca;Casablanca-Settat;2025-09-07;Régulier
+C0244;Youssef;Bennani;Oujda;Oriental;2025-06-27;Nouveau
+C0245;Mehdi;Amrani;Marrakech;Marrakech-Safi;2023-05-15;Régulier
+C0246;Karim;Mansouri;Tétouan;Tanger-Tétouan-Al Hoceïma;2024-10-27;Régulier
+C0247;Aya;Bennani;Oujda;Oriental;2025-11-01;Régulier
+C0248;Aya;Berrada;Rabat;Rabat-Salé-Kénitra;2024-03-16;Premium
+C0249;Rania;Lahlou;Meknès;Fès-Meknès;2024-11-25;Nouveau
+C0250;Aya;Idrissi;Rabat;Rabat-Salé-Kénitra;2024-10-02;Régulier
+C0251;Adil;Bennani;Agadir;Souss-Massa;2023-11-09;Nouveau
+C0252;Aya;Bennani;Rabat;Rabat-Salé-Kénitra;2023-07-10;Régulier
+C0253;Soufiane;Alaoui;Agadir;Souss-Massa;2023-09-24;Régulier
+C0254;Salma;Lahlou;Kénitra;Rabat-Salé-Kénitra;2024-11-06;Nouveau
+C0255;Meryem;Mansouri;Meknès;Fès-Meknès;2023-04-16;Nouveau
+C0256;Omar;El Fassi;Rabat;Rabat-Salé-Kénitra;2025-11-05;Régulier
+C0257;Lina;Chraibi;Fès;Fès-Meknès;2023-08-10;Nouveau
+C0258;Aya;Chraibi;Tanger;Tanger-Tétouan-Al Hoceïma;2024-04-08;Premium
+C0259;Hamza;Alaoui;Tétouan;Tanger-Tétouan-Al Hoceïma;2023-02-23;Nouveau
+C0260;Lina;Alaoui;Tanger;Tanger-Tétouan-Al Hoceïma;2024-11-26;Nouveau
+C0261;Youssef;El Fassi;Marrakech;Marrakech-Safi;2025-03-31;Régulier
+C0262;Hajar;Tazi;Casablanca;Casablanca-Settat;2023-07-07;Nouveau
+C0263;Nadia;Idrissi;Oujda;Oriental;2024-11-29;Nouveau
+C0264;Sara;El Fassi;Agadir;Souss-Massa;2023-06-23;Nouveau
+C0265;Youssef;Amrani;Tétouan;Tanger-Tétouan-Al Hoceïma;2023-04-12;Nouveau
+C0266;Rania;Lahlou;Meknès;Fès-Meknès;2025-09-21;Nouveau
+C0267;Lina;Lahlou;Kénitra;Rabat-Salé-Kénitra;2023-08-22;Nouveau
+C0268;Hajar;Kettani;Tétouan;Tanger-Tétouan-Al Hoceïma;2025-09-23;Nouveau
+C0269;Sara;Alaoui;Fès;Fès-Meknès;2025-03-20;Nouveau
+C0270;Hamza;Amrani;Fès;Fès-Meknès;2023-10-09;Nouveau
+C0271;Aya;El Fassi;Casablanca;Casablanca-Settat;2025-10-15;Nouveau
+C0272;Hajar;Chraibi;Kénitra;Rabat-Salé-Kénitra;2024-04-16;Régulier
+C0273;Karim;Ouazzani;Agadir;Souss-Massa;2023-05-28;Nouveau
+C0274;Youssef;Idrissi;Casablanca;Casablanca-Settat;2025-07-30;Régulier
+C0275;Aya;Amrani;Tétouan;Tanger-Tétouan-Al Hoceïma;2025-04-08;Nouveau
+C0276;Nadia;Mansouri;Casablanca;Casablanca-Settat;2024-10-27;Régulier
+C0277;Aya;Bennani;Agadir;Souss-Massa;2023-06-30;Nouveau
+C0278;Hajar;Bennani;Tétouan;Tanger-Tétouan-Al Hoceïma;2025-03-31;Nouveau
+C0279;Imane;Idrissi;Tanger;Tanger-Tétouan-Al Hoceïma;2024-11-26;Régulier
+C0280;Salma;Chraibi;Rabat;Rabat-Salé-Kénitra;2025-11-11;Régulier
+C0281;Mehdi;Tazi;Agadir;Souss-Massa;2024-12-20;Nouveau
+C0282;Nadia;Mansouri;Tanger;Tanger-Tétouan-Al Hoceïma;2024-02-09;Nouveau
+C0283;Adil;Berrada;Rabat;Rabat-Salé-Kénitra;2023-12-29;Régulier
+C0284;Anas;Kettani;Tétouan;Tanger-Tétouan-Al Hoceïma;2025-07-08;Nouveau
+C0285;Adil;Berrada;Oujda;Oriental;2023-05-20;Régulier
+C0286;Lina;Chraibi;Tanger;Tanger-Tétouan-Al Hoceïma;2023-04-26;Nouveau
+C0287;Sara;Alaoui;Oujda;Oriental;2025-07-14;Nouveau
+C0288;Youssef;Mansouri;Tanger;Tanger-Tétouan-Al Hoceïma;2023-06-07;Régulier
+C0289;Soufiane;Ouazzani;Meknès;Fès-Meknès;2025-08-05;Premium
+C0290;Anas;Mansouri;Oujda;Oriental;2024-01-21;Régulier
+C0291;Rania;Bennani;Marrakech;Marrakech-Safi;2023-05-07;Régulier
+C0292;Hajar;Kettani;Agadir;Souss-Massa;2023-06-22;Nouveau
+C0293;Rania;Chraibi;Fès;Fès-Meknès;2025-06-15;Régulier
+C0294;Lina;Amrani;Marrakech;Marrakech-Safi;2025-01-15;Nouveau
+C0295;Anas;Bennani;Agadir;Souss-Massa;2023-04-18;Nouveau
+C0296;Meryem;Amrani;Kénitra;Rabat-Salé-Kénitra;2025-03-02;Régulier
+C0297;Anas;Bennani;Tétouan;Tanger-Tétouan-Al Hoceïma;2023-11-04;Régulier
+C0298;Meryem;Kettani;Marrakech;Marrakech-Safi;2024-12-17;Régulier
+C0299;Youssef;Amrani;Meknès;Fès-Meknès;2023-09-22;Régulier
+C0300;Hajar;Bennani;Agadir;Souss-Massa;2023-09-19;Régulier
+C0301;Lina;Alaoui;Meknès;Fès-Meknès;2025-11-07;Nouveau
+C0302;Anas;Berrada;Marrakech;Marrakech-Safi;2024-03-14;Nouveau
+C0303;Youssef;Amrani;Marrakech;Marrakech-Safi;2023-11-14;Régulier
+C0304;Soufiane;Ouazzani;Rabat;Rabat-Salé-Kénitra;2025-11-05;Premium
+C0305;Mehdi;Mansouri;Casablanca;Casablanca-Settat;2024-11-20;Nouveau
+C0306;Nadia;Ouazzani;Marrakech;Marrakech-Safi;2024-01-06;Nouveau
+C0307;Imane;Berrada;Meknès;Fès-Meknès;2025-01-16;Régulier
+C0308;Soufiane;Tazi;Oujda;Oriental;2024-04-24;Nouveau
+C0309;Lina;Kettani;Oujda;Oriental;2024-02-02;Premium
+C0310;Meryem;Lahlou;Oujda;Oriental;2025-08-03;Régulier
+C0311;Omar;Mansouri;Meknès;Fès-Meknès;2023-11-28;Nouveau
+C0312;Adil;Idrissi;Tanger;Tanger-Tétouan-Al Hoceïma;2023-04-17;Régulier
+C0313;Salma;Amrani;Rabat;Rabat-Salé-Kénitra;2025-11-22;Nouveau
+C0314;Rania;Chraibi;Marrakech;Marrakech-Safi;2024-07-12;Nouveau
+C0315;Imane;Berrada;Meknès;Fès-Meknès;2023-07-07;Premium
+C0316;Sara;Lahlou;Casablanca;Casablanca-Settat;2025-04-29;Régulier
+C0317;Youssef;Idrissi;Fès;Fès-Meknès;2025-03-01;Nouveau
+C0318;Anas;El Fassi;Agadir;Souss-Massa;2023-07-22;Nouveau
+C0319;Mehdi;Ouazzani;Tanger;Tanger-Tétouan-Al Hoceïma;2025-08-25;Régulier
+C0320;Youssef;Alaoui;Tétouan;Tanger-Tétouan-Al Hoceïma;2023-01-11;Nouveau
+C0321;Aya;Bennani;Marrakech;Marrakech-Safi;2025-12-16;Régulier
+C0322;Salma;Alaoui;Fès;Fès-Meknès;2024-09-08;Nouveau
+C0323;Youssef;Bennani;Tétouan;Tanger-Tétouan-Al Hoceïma;2025-07-25;Régulier
+C0324;Hajar;Mansouri;Oujda;Oriental;2023-02-03;Nouveau
+C0325;Aya;Alaoui;Marrakech;Marrakech-Safi;2024-08-19;Régulier
+C0326;Nadia;Kettani;Fès;Fès-Meknès;2025-05-03;Régulier
+C0327;Youssef;Chraibi;Kénitra;Rabat-Salé-Kénitra;2025-01-08;Régulier
+C0328;Karim;Berrada;Kénitra;Rabat-Salé-Kénitra;2023-02-11;Nouveau
+C0329;Hamza;Ouazzani;Meknès;Fès-Meknès;2025-02-03;Nouveau
+C0330;Imane;Ouazzani;Rabat;Rabat-Salé-Kénitra;2024-12-07;Régulier
+C0331;Mehdi;Alaoui;Rabat;Rabat-Salé-Kénitra;2024-11-11;Nouveau
+C0332;Rania;Ouazzani;Agadir;Souss-Massa;2023-12-25;Régulier
+C0333;Youssef;Ouazzani;Marrakech;Marrakech-Safi;2023-10-04;Régulier
+C0334;Meryem;Tazi;Oujda;Oriental;2023-03-17;Nouveau
+C0335;Anas;Amrani;Fès;Fès-Meknès;2023-03-27;Régulier
+C0336;Hamza;Alaoui;Kénitra;Rabat-Salé-Kénitra;2025-08-27;Régulier
+C0337;Lina;Alaoui;Fès;Fès-Meknès;2024-08-08;Régulier
+C0338;Salma;Idrissi;Agadir;Souss-Massa;2024-07-13;Nouveau
+C0339;Karim;Idrissi;Meknès;Fès-Meknès;2025-06-19;Premium
+C0340;Lina;Chraibi;Oujda;Oriental;2025-10-15;Nouveau
+C0341;Youssef;Lahlou;Rabat;Rabat-Salé-Kénitra;2025-05-19;Régulier
+C0342;Anas;Bennani;Marrakech;Marrakech-Safi;2024-08-24;Nouveau
+C0343;Rania;Mansouri;Tanger;Tanger-Tétouan-Al Hoceïma;2024-09-19;Régulier
+C0344;Lina;Berrada;Marrakech;Marrakech-Safi;2025-06-28;Nouveau
+C0345;Hamza;Kettani;Agadir;Souss-Massa;2025-06-09;Premium
+C0346;Karim;Idrissi;Casablanca;Casablanca-Settat;2023-06-03;Régulier
+C0347;Mehdi;Mansouri;Marrakech;Marrakech-Safi;2023-03-05;Régulier
+C0348;Mehdi;Bennani;Oujda;Oriental;2023-03-13;Nouveau
+C0349;Karim;Mansouri;Agadir;Souss-Massa;2025-01-11;Nouveau
+C0350;Lina;Idrissi;Marrakech;Marrakech-Safi;2025-07-10;Nouveau
+C0351;Hajar;Idrissi;Rabat;Rabat-Salé-Kénitra;2023-10-09;Nouveau
+C0352;Salma;Alaoui;Tanger;Tanger-Tétouan-Al Hoceïma;2024-05-26;Régulier
+C0353;Karim;Chraibi;Oujda;Oriental;2025-11-26;Nouveau
+C0354;Omar;Mansouri;Tanger;Tanger-Tétouan-Al Hoceïma;2025-07-02;Nouveau
+C0355;Salma;El Fassi;Oujda;Oriental;2024-02-14;Régulier
+C0356;Rania;Bennani;Oujda;Oriental;2023-12-20;Régulier
+C0357;Youssef;Chraibi;Agadir;Souss-Massa;2024-12-12;Régulier
+C0358;Nadia;Idrissi;Tanger;Tanger-Tétouan-Al Hoceïma;2023-11-19;Régulier
+C0359;Mehdi;Tazi;Rabat;Rabat-Salé-Kénitra;2024-02-16;Régulier
+C0360;Soufiane;Mansouri;Casablanca;Casablanca-Settat;2025-01-09;Nouveau
+C0361;Youssef;Bennani;Kénitra;Rabat-Salé-Kénitra;2023-09-23;Nouveau
+C0362;Aya;Lahlou;Oujda;Oriental;2025-12-12;Régulier
+C0363;Anas;Kettani;Rabat;Rabat-Salé-Kénitra;2023-09-14;Nouveau
+C0364;Lina;El Fassi;Oujda;Oriental;2025-11-25;Régulier
+C0365;Mehdi;Lahlou;Kénitra;Rabat-Salé-Kénitra;2024-01-08;Régulier
+C0366;Hajar;El Fassi;Casablanca;Casablanca-Settat;2023-09-12;Nouveau
+C0367;Imane;Idrissi;Marrakech;Marrakech-Safi;2024-10-22;Premium
+C0368;Youssef;Amrani;Kénitra;Rabat-Salé-Kénitra;2024-08-04;Nouveau
+C0369;Mehdi;Kettani;Kénitra;Rabat-Salé-Kénitra;2024-07-16;Nouveau
+C0370;Hajar;Kettani;Kénitra;Rabat-Salé-Kénitra;2023-07-11;Nouveau
+C0371;Nadia;Kettani;Tétouan;Tanger-Tétouan-Al Hoceïma;2023-11-12;Régulier
+C0372;Sara;Alaoui;Tétouan;Tanger-Tétouan-Al Hoceïma;2024-11-22;Nouveau
+C0373;Omar;Mansouri;Tétouan;Tanger-Tétouan-Al Hoceïma;2024-06-26;Nouveau
+C0374;Soufiane;Amrani;Casablanca;Casablanca-Settat;2025-10-16;Régulier
+C0375;Imane;Kettani;Tanger;Tanger-Tétouan-Al Hoceïma;2025-09-16;Nouveau
+C0376;Sara;El Fassi;Oujda;Oriental;2023-05-30;Nouveau
+C0377;Omar;Idrissi;Oujda;Oriental;2025-08-09;Régulier
+C0378;Lina;Lahlou;Agadir;Souss-Massa;2024-10-15;Nouveau
+C0379;Soufiane;Bennani;Agadir;Souss-Massa;2025-11-20;Nouveau
+C0380;Hamza;Berrada;Oujda;Oriental;2023-09-08;Nouveau
+C0381;Meryem;Lahlou;Rabat;Rabat-Salé-Kénitra;2023-04-14;Régulier
+C0382;Nadia;Idrissi;Meknès;Fès-Meknès;2024-05-23;Premium
+C0383;Nadia;Berrada;Agadir;Souss-Massa;2024-01-24;Premium
+C0384;Meryem;Berrada;Oujda;Oriental;2025-10-18;Nouveau
+C0385;Rania;Tazi;Meknès;Fès-Meknès;2025-11-01;Nouveau
+C0386;Sara;Amrani;Agadir;Souss-Massa;2023-04-10;Régulier
+C0387;Soufiane;Alaoui;Oujda;Oriental;2024-08-08;Régulier
+C0388;Hamza;Ouazzani;Meknès;Fès-Meknès;2023-10-02;Nouveau
+C0389;Sara;Lahlou;Meknès;Fès-Meknès;2025-01-19;Nouveau
+C0390;Lina;Chraibi;Kénitra;Rabat-Salé-Kénitra;2024-02-03;Nouveau
+C0391;Rania;Chraibi;Meknès;Fès-Meknès;2025-10-29;Nouveau
+C0392;Mehdi;Bennani;Tétouan;Tanger-Tétouan-Al Hoceïma;2023-09-01;Nouveau
+C0393;Mehdi;Tazi;Agadir;Souss-Massa;2025-01-18;Régulier
+C0394;Sara;Alaoui;Meknès;Fès-Meknès;2025-10-21;Nouveau
+C0395;Hajar;Berrada;Agadir;Souss-Massa;2025-08-28;Nouveau
+C0396;Anas;Mansouri;Kénitra;Rabat-Salé-Kénitra;2023-10-14;Nouveau
+C0397;Anas;Chraibi;Meknès;Fès-Meknès;2024-09-04;Régulier
+C0398;Meryem;Berrada;Kénitra;Rabat-Salé-Kénitra;2025-09-30;Régulier
+C0399;Salma;Lahlou;Agadir;Souss-Massa;2024-11-09;Régulier
+C0400;Hamza;Kettani;Casablanca;Casablanca-Settat;2025-08-29;Régulier
+C0401;Sara;Mansouri;Tétouan;Tanger-Tétouan-Al Hoceïma;2024-04-11;Régulier
+C0402;Mehdi;Kettani;Kénitra;Rabat-Salé-Kénitra;2025-02-17;Nouveau
+C0403;Omar;Alaoui;Tétouan;Tanger-Tétouan-Al Hoceïma;2023-08-14;Nouveau
+C0404;Aya;Ouazzani;Meknès;Fès-Meknès;2023-11-07;Nouveau
+C0405;Sara;Ouazzani;Kénitra;Rabat-Salé-Kénitra;2025-08-23;Nouveau
+C0406;Adil;Chraibi;Fès;Fès-Meknès;2024-10-27;Nouveau
+C0407;Soufiane;Idrissi;Marrakech;Marrakech-Safi;2025-07-30;Régulier
+C0408;Omar;Tazi;Tanger;Tanger-Tétouan-Al Hoceïma;2025-09-18;Nouveau
+C0409;Meryem;Amrani;Tanger;Tanger-Tétouan-Al Hoceïma;2024-04-05;Régulier
+C0410;Adil;Idrissi;Oujda;Oriental;2024-10-11;Régulier
+C0411;Salma;Mansouri;Tanger;Tanger-Tétouan-Al Hoceïma;2024-08-12;Régulier
+C0412;Lina;El Fassi;Meknès;Fès-Meknès;2025-03-19;Nouveau
+C0413;Lina;Berrada;Tanger;Tanger-Tétouan-Al Hoceïma;2023-06-11;Régulier
+C0414;Omar;Chraibi;Oujda;Oriental;2024-03-14;Nouveau
+C0415;Mehdi;Bennani;Kénitra;Rabat-Salé-Kénitra;2024-07-10;Régulier
+C0416;Imane;Alaoui;Tétouan;Tanger-Tétouan-Al Hoceïma;2024-05-05;Régulier
+C0417;Imane;Alaoui;Kénitra;Rabat-Salé-Kénitra;2024-04-07;Nouveau
+C0418;Salma;Kettani;Agadir;Souss-Massa;2025-08-25;Régulier
+C0419;Aya;Kettani;Casablanca;Casablanca-Settat;2023-11-20;Premium
+C0420;Omar;Amrani;Oujda;Oriental;2025-09-04;Nouveau
+C0421;Imane;Chraibi;Casablanca;Casablanca-Settat;2023-07-03;Régulier
+C0422;Aya;El Fassi;Casablanca;Casablanca-Settat;2023-12-25;Premium
+C0423;Adil;El Fassi;Casablanca;Casablanca-Settat;2025-03-24;Premium
+C0424;Amine;Amrani;Tanger;Tanger-Tétouan-Al Hoceïma;2023-03-18;Régulier
+C0425;Meryem;Berrada;Rabat;Rabat-Salé-Kénitra;2024-11-17;Premium
+C0426;Adil;El Fassi;Kénitra;Rabat-Salé-Kénitra;2025-12-09;Régulier
+C0427;Omar;Bennani;Oujda;Oriental;2024-07-12;Nouveau
+C0428;Nadia;Alaoui;Oujda;Oriental;2024-06-10;Régulier
+C0429;Nadia;Mansouri;Tanger;Tanger-Tétouan-Al Hoceïma;2024-01-31;Régulier
+C0430;Hajar;Idrissi;Meknès;Fès-Meknès;2025-05-25;Nouveau
+C0431;Mehdi;Berrada;Rabat;Rabat-Salé-Kénitra;2024-01-14;Nouveau
+C0432;Hamza;Lahlou;Fès;Fès-Meknès;2023-01-14;Nouveau
+C0433;Meryem;Mansouri;Tanger;Tanger-Tétouan-Al Hoceïma;2024-11-06;Régulier
+C0434;Lina;Ouazzani;Casablanca;Casablanca-Settat;2024-06-19;Nouveau
+C0435;Meryem;El Fassi;Rabat;Rabat-Salé-Kénitra;2025-08-11;Nouveau
+C0436;Salma;Kettani;Kénitra;Rabat-Salé-Kénitra;2024-09-28;Premium
+C0437;Imane;Tazi;Tanger;Tanger-Tétouan-Al Hoceïma;2025-01-22;Premium
+C0438;Rania;Ouazzani;Oujda;Oriental;2023-11-10;Premium
+C0439;Soufiane;Berrada;Agadir;Souss-Massa;2025-05-01;Régulier
+C0440;Youssef;Chraibi;Fès;Fès-Meknès;2024-05-21;Nouveau
+C0441;Salma;Alaoui;Agadir;Souss-Massa;2023-06-09;Régulier
+C0442;Soufiane;El Fassi;Kénitra;Rabat-Salé-Kénitra;2024-02-19;Nouveau
+C0443;Salma;Kettani;Kénitra;Rabat-Salé-Kénitra;2025-06-23;Nouveau
+C0444;Youssef;Chraibi;Tétouan;Tanger-Tétouan-Al Hoceïma;2025-09-28;Nouveau
+C0445;Mehdi;Chraibi;Casablanca;Casablanca-Settat;2025-07-17;Nouveau
+C0446;Soufiane;Berrada;Tétouan;Tanger-Tétouan-Al Hoceïma;2023-04-29;Régulier
+C0447;Karim;Amrani;Tanger;Tanger-Tétouan-Al Hoceïma;2023-02-14;Régulier
+C0448;Sara;Lahlou;Fès;Fès-Meknès;2023-05-30;Nouveau
+C0449;Youssef;Berrada;Rabat;Rabat-Salé-Kénitra;2023-05-04;Nouveau
+C0450;Mehdi;Kettani;Meknès;Fès-Meknès;2024-01-04;Premium
+C0451;Karim;Berrada;Meknès;Fès-Meknès;2025-02-05;Régulier
+C0452;Youssef;Kettani;Meknès;Fès-Meknès;2025-02-08;Premium
+C0453;Lina;Bennani;Kénitra;Rabat-Salé-Kénitra;2023-09-30;Nouveau
+C0454;Hajar;El Fassi;Kénitra;Rabat-Salé-Kénitra;2025-03-15;Régulier
+C0455;Amine;Amrani;Fès;Fès-Meknès;2023-01-08;Régulier
+C0456;Soufiane;Lahlou;Kénitra;Rabat-Salé-Kénitra;2025-05-18;Régulier
+C0457;Lina;El Fassi;Fès;Fès-Meknès;2025-08-01;Nouveau
+C0458;Aya;Mansouri;Rabat;Rabat-Salé-Kénitra;2023-03-07;Régulier
+C0459;Omar;Bennani;Casablanca;Casablanca-Settat;2024-05-07;Nouveau
+C0460;Sara;Tazi;Casablanca;Casablanca-Settat;2025-07-03;Régulier
+C0461;Imane;Chraibi;Meknès;Fès-Meknès;2025-06-17;Nouveau
+C0462;Hajar;Amrani;Casablanca;Casablanca-Settat;2023-10-14;Nouveau
+C0463;Anas;Tazi;Tétouan;Tanger-Tétouan-Al Hoceïma;2024-10-15;Nouveau
+C0464;Imane;Lahlou;Marrakech;Marrakech-Safi;2025-12-03;Nouveau
+C0465;Aya;Chraibi;Casablanca;Casablanca-Settat;2023-12-25;Régulier
+C0466;Hajar;Idrissi;Agadir;Souss-Massa;2025-02-19;Régulier
+C0467;Meryem;Lahlou;Meknès;Fès-Meknès;2023-11-02;Nouveau
+C0468;Imane;Tazi;Kénitra;Rabat-Salé-Kénitra;2025-08-27;Nouveau
+C0469;Sara;Chraibi;Marrakech;Marrakech-Safi;2025-08-06;Nouveau
+C0470;Karim;Tazi;Meknès;Fès-Meknès;2023-10-02;Nouveau
+C0471;Rania;Idrissi;Agadir;Souss-Massa;2023-06-11;Nouveau
+C0472;Hamza;Lahlou;Fès;Fès-Meknès;2023-04-16;Régulier
+C0473;Youssef;Tazi;Tétouan;Tanger-Tétouan-Al Hoceïma;2023-03-22;Régulier
+C0474;Adil;Tazi;Tétouan;Tanger-Tétouan-Al Hoceïma;2024-03-20;Régulier
+C0475;Amine;Tazi;Agadir;Souss-Massa;2024-09-12;Premium
+C0476;Imane;Ouazzani;Rabat;Rabat-Salé-Kénitra;2025-09-07;Régulier
+C0477;Imane;Chraibi;Fès;Fès-Meknès;2025-03-23;Nouveau
+C0478;Rania;Chraibi;Tanger;Tanger-Tétouan-Al Hoceïma;2025-02-18;Régulier
+C0479;Lina;Chraibi;Tanger;Tanger-Tétouan-Al Hoceïma;2024-06-19;Premium
+C0480;Adil;Idrissi;Oujda;Oriental;2023-07-21;Premium
+C0481;Aya;Alaoui;Agadir;Souss-Massa;2024-10-02;Régulier
+C0482;Amine;Amrani;Fès;Fès-Meknès;2023-10-26;Régulier
+C0483;Meryem;El Fassi;Tétouan;Tanger-Tétouan-Al Hoceïma;2025-05-05;Nouveau
+C0484;Imane;Berrada;Fès;Fès-Meknès;2025-02-16;Régulier
+C0485;Adil;Ouazzani;Agadir;Souss-Massa;2024-06-11;Régulier
+C0486;Nadia;Ouazzani;Oujda;Oriental;2025-08-01;Régulier
+C0487;Soufiane;Berrada;Marrakech;Marrakech-Safi;2023-10-14;Nouveau
+C0488;Hajar;Alaoui;Kénitra;Rabat-Salé-Kénitra;2023-05-01;Régulier
+C0489;Amine;Lahlou;Rabat;Rabat-Salé-Kénitra;2023-04-10;Nouveau
+C0490;Mehdi;Alaoui;Fès;Fès-Meknès;2023-05-20;Nouveau
+C0491;Sara;Mansouri;Oujda;Oriental;2025-02-03;Régulier
+C0492;Adil;Alaoui;Tétouan;Tanger-Tétouan-Al Hoceïma;2025-09-16;Nouveau
+C0493;Amine;Alaoui;Kénitra;Rabat-Salé-Kénitra;2025-04-22;Régulier
+C0494;Amine;Chraibi;Tanger;Tanger-Tétouan-Al Hoceïma;2024-08-10;Régulier
+C0495;Salma;Bennani;Meknès;Fès-Meknès;2024-01-03;Régulier
+C0496;Hajar;Amrani;Fès;Fès-Meknès;2024-01-29;Régulier
+C0497;Youssef;Idrissi;Tanger;Tanger-Tétouan-Al Hoceïma;2025-03-23;Premium
+C0498;Imane;Amrani;Oujda;Oriental;2024-05-13;Régulier
+C0499;Youssef;Lahlou;Rabat;Rabat-Salé-Kénitra;2023-03-06;Nouveau
+C0500;Sara;Kettani;Kénitra;Rabat-Salé-Kénitra;2025-09-01;Nouveau
